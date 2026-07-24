@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/HIDBatteryMonitor.Core/HIDBatteryMonitor.Core.csproj" />
+  <Project Path="src/HIDBatteryMonitor.HID/HIDBatteryMonitor.HID.csproj" />
+  <Project Path="src/HIDBatteryMonitor.UI/HIDBatteryMonitor.UI.csproj" />
+  <Project Path="tests/HIDBatteryMonitor.Tests/HIDBatteryMonitor.Tests.csproj" />
+</Solution>
